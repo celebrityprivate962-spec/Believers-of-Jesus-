@@ -2,9 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Believers of Jesus Foundation | Private</title>
-  <!-- Using high-quality imagery from Unsplash for a real, premium foundation feel -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>Believers of Jesus Foundation | Private & Invitation Only</title>
   <style>
     * {
       margin: 0;
@@ -13,153 +12,150 @@
     }
 
     body {
-      background: #0e0e0e;
+      background: #0b0a07;
       font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
       display: flex;
       align-items: center;
       justify-content: center;
       min-height: 100vh;
-      padding: 2rem 1.5rem;
-      background-image: radial-gradient(circle at 15% 30%, rgba(180, 150, 90, 0.08) 0%, transparent 40%);
+      padding: 1.2rem;
+      background-image: radial-gradient(circle at 30% 20%, rgba(200, 160, 70, 0.12) 0%, transparent 55%);
+      margin: 0;
     }
 
-    .site-wrapper {
-      max-width: 1300px;
+    .premium-wrapper {
+      max-width: 1250px;
       width: 100%;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(24px);
-      background: #fefdfb;
-      border-radius: 3.5rem;
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), 0 10px 25px rgba(0, 0, 0, 0.4);
+      background: #fdfbf5;
+      backdrop-filter: blur(20px);
+      background: #fefcf7;
+      border-radius: 2.8rem;
+      box-shadow: 0 35px 80px rgba(0, 0, 0, 0.6), 0 12px 28px rgba(0,0,0,0.5);
       overflow: hidden;
-      border: 1px solid rgba(200, 170, 110, 0.25);
+      border: 1px solid rgba(200, 165, 80, 0.3);
       display: flex;
       flex-direction: column;
     }
 
-    /* header with elegant cross & olive imagery */
-    .private-header {
-      background: #1c1a17;
-      background-image: linear-gradient(105deg, #1f1c16 0%, #2b241a 100%);
-      padding: 2.2rem 3rem;
+    /* Header */
+    .sacred-header {
+      background: #1b1712;
+      background-image: linear-gradient(115deg, #1e1b13 0%, #2a2419 100%);
+      padding: 1.8rem 2rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 2px solid #c7a55b;
+      border-bottom: 2px solid #cfb36b;
       flex-wrap: wrap;
-      gap: 1.5rem;
-    }
-
-    .logo-area {
-      display: flex;
-      align-items: center;
       gap: 1.2rem;
     }
 
-    .cross-icon {
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .cross-emblem {
       background: #d4af37;
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2.2rem;
-      font-weight: 400;
-      color: #1e1b15;
-      box-shadow: 0 0 18px rgba(212, 175, 55, 0.5);
+      font-size: 2.3rem;
+      color: #1e1b14;
+      box-shadow: 0 0 22px rgba(212, 175, 55, 0.65);
       background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop');
       background-size: cover;
       background-position: center;
-      border: 2px solid #e4c580;
-      text-shadow: 0 0 8px white;
-      line-height: 1;
+      border: 2px solid #efd392;
+      text-shadow: 0 0 8px #fff4d0;
     }
 
-    .foundation-title h1 {
-      font-size: 2rem;
-      font-weight: 600;
+    .brand-text h1 {
+      font-size: clamp(1.6rem, 4vw, 2.1rem);
+      font-weight: 650;
       letter-spacing: 1px;
-      color: #f3e7cf;
+      color: #f3e8cf;
       text-transform: uppercase;
       line-height: 1.2;
     }
 
-    .foundation-title p {
-      color: #bc9f6b;
+    .brand-text p {
+      color: #bfa46b;
       font-style: italic;
-      font-size: 0.9rem;
-      letter-spacing: 2px;
-      margin-top: 4px;
+      font-size: 0.85rem;
+      letter-spacing: 2.5px;
     }
 
-    .lock-badge {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid #b49450;
-      padding: 0.7rem 2rem;
+    .private-tag {
+      background: rgba(255, 255, 240, 0.07);
+      border: 1px solid #c2a155;
+      padding: 0.6rem 1.8rem;
       border-radius: 3rem;
-      color: #e7d7b8;
+      color: #e5d5af;
       font-weight: 500;
       display: flex;
       align-items: center;
       gap: 0.5rem;
-      backdrop-filter: blur(8px);
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
+      backdrop-filter: blur(12px);
+      font-size: 0.85rem;
+      letter-spacing: 1.8px;
+      white-space: nowrap;
     }
 
-    .lock-badge span {
-      font-size: 1.3rem;
-      filter: drop-shadow(0 0 5px gold);
+    .private-tag span {
+      font-size: 1.2rem;
     }
 
-    /* main content */
-    .main-content {
+    /* Main layout responsive */
+    .main-layout {
       display: flex;
       flex-wrap: wrap;
-      background: #fffdf7;
+      background: #fffef9;
     }
 
-    .left-panel {
+    .left-side {
       flex: 1 1 55%;
-      padding: 2.8rem 2.5rem;
+      padding: 2.5rem 2rem;
       background: #ffffff;
       background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&auto=format&fit=crop');
       background-size: cover;
-      background-position: center 30%;
+      background-position: center 35%;
       background-blend-mode: overlay;
-      background-color: rgba(255, 250, 245, 0.92);
-      border-right: 1px solid #e7d7b0;
+      background-color: rgba(255, 250, 242, 0.94);
+      border-right: 1px solid #ecd9a8;
     }
 
-    .right-panel {
+    .right-side {
       flex: 1 1 45%;
       background: #f7f3e9;
-      background-image: linear-gradient(145deg, #f9f5ec 0%, #f1ebda 100%);
-      padding: 2.8rem 2.5rem;
+      background-image: linear-gradient(150deg, #faf6ee 0%, #f1ebd7 100%);
+      padding: 2.5rem 2rem;
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
 
-    .bible-quote {
-      font-size: 1.5rem;
+    .scripture-box {
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
       font-weight: 500;
-      color: #3d3627;
-      border-left: 6px solid #c7a55b;
-      padding-left: 1.8rem;
-      margin: 1.8rem 0 2rem;
+      color: #3d3422;
+      border-left: 7px solid #c7a55b;
+      padding: 1.3rem 1.8rem;
+      margin: 1.5rem 0 2rem;
       font-style: italic;
+      background: rgba(255, 250, 240, 0.8);
+      border-radius: 0 24px 24px 0;
       line-height: 1.5;
-      background: rgba(255, 255, 240, 0.7);
-      padding: 1.5rem 2rem;
-      border-radius: 0 20px 20px 0;
     }
 
-    .bible-quote span {
+    .scripture-box span {
       display: block;
-      margin-top: 0.8rem;
+      margin-top: 0.7rem;
       font-weight: 700;
       font-style: normal;
       color: #5e4a2b;
@@ -167,114 +163,131 @@
       letter-spacing: 1px;
     }
 
-    .kenny-section {
-      margin-top: 2rem;
-      background: #fff;
-      border-radius: 2.5rem;
-      padding: 1.8rem;
-      box-shadow: 0 15px 35px rgba(0,0,0,0.08);
-      border: 1px solid #d9c28b;
+    /* Kenny Chesney section without image */
+    .top-contributor {
+      background: #ffffff;
+      border-radius: 2.2rem;
+      padding: 1.8rem 2rem;
+      box-shadow: 0 18px 35px rgba(0,0,0,0.06);
+      border: 1px solid #dfc894;
+      margin: 1.8rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .kenny-header {
       display: flex;
       align-items: center;
-      gap: 1.5rem;
       flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: space-between;
     }
 
-    .kenny-img {
-      width: 100px;
-      height: 100px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid #d4af37;
-      box-shadow: 0 8px 20px rgba(180, 130, 30, 0.4);
-      background: #b89b5c;
-    }
-
-    .kenny-info h3 {
-      font-size: 1.7rem;
-      font-weight: 650;
-      color: #2e2719;
+    .kenny-name {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #2e2618;
       letter-spacing: -0.3px;
-    }
-
-    .gifted-heart {
       display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .gifted-badge {
+      background: #e7cf8c;
+      color: #1f1b0e;
+      padding: 0.3rem 1.3rem;
+      border-radius: 2.5rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
-      color: #b48b3a;
-      font-weight: 600;
-      margin: 0.3rem 0 0.5rem;
+      gap: 0.3rem;
     }
 
-    .gifted-heart i {
+    .heart-icon {
       font-size: 1.5rem;
-      color: #c49a2b;
+      color: #b48b3a;
     }
 
-    .contributor-badge {
-      background: #1e1b15;
-      color: #f0e3c9;
-      padding: 0.3rem 1.2rem;
-      border-radius: 2rem;
-      font-size: 0.8rem;
-      display: inline-block;
+    .contributor-title {
+      font-weight: 650;
+      color: #8b7443;
+      margin-top: 0.2rem;
+      font-size: 1rem;
+      text-transform: uppercase;
       letter-spacing: 1.5px;
-      font-weight: 600;
     }
 
-    .members-grid {
+    .quote-text {
+      color: #4f4026;
+      font-style: italic;
+      margin-top: 0.7rem;
+      font-size: 1rem;
+    }
+
+    /* Members list - names and titles only */
+    .partners-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.2rem;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1.3rem;
       margin: 2rem 0 1.5rem;
     }
 
-    .member-card {
+    .partner-entry {
       background: white;
-      border-radius: 1.5rem;
-      padding: 1rem;
-      display: flex;
-      align-items: center;
-      gap: 0.8rem;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.04);
-      border: 1px solid #e2d3b2;
-      transition: all 0.2s;
-    }
-
-    .member-card img {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2px solid #c7a55b;
-    }
-
-    .member-info strong {
-      font-size: 0.9rem;
-      color: #3d3522;
-    }
-
-    .member-info p {
-      font-size: 0.7rem;
-      color: #7b6e50;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-    }
-
-    .invite-note {
-      background: #f5efe2;
-      border-radius: 2rem;
-      padding: 1.5rem;
-      margin-top: 1.5rem;
-      border: 1px dashed #b49450;
+      border-radius: 1.6rem;
+      padding: 1.1rem 1rem;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.03);
+      border: 1px solid #e2d2ae;
       text-align: center;
-      color: #4b3c24;
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .partner-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #3d3421;
+      letter-spacing: -0.2px;
+    }
+
+    .partner-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: #8b7a57;
+      letter-spacing: 1.2px;
+      margin-top: 0.3rem;
+      font-weight: 600;
+    }
+
+    .invitation-message {
+      background: #f6efe0;
+      border-radius: 2rem;
+      padding: 1.8rem 1.5rem;
+      margin: 1.5rem 0 0.5rem;
+      border: 1px dashed #b5944b;
+      text-align: center;
+      color: #3f3321;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      justify-content: center;
+      margin: 1.5rem 0 0.5rem;
     }
 
     .btn {
       background: transparent;
-      border: 2px solid #b49450;
-      color: #3f3520;
+      border: 2px solid #b5944c;
+      color: #3f3522;
       padding: 0.8rem 2rem;
       border-radius: 3rem;
       font-weight: 600;
@@ -282,163 +295,176 @@
       letter-spacing: 1px;
       background: white;
       cursor: default;
-      transition: 0.2s;
       text-transform: uppercase;
+      transition: 0.15s;
     }
 
     .btn-gold {
       background: #d4af37;
       border-color: #d4af37;
-      color: #1e1b14;
+      color: #1a170f;
       font-weight: 700;
     }
 
-    .btn-row {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin: 1.2rem 0;
+    .btn-outline-light {
+      background: transparent;
+      border: 2px solid #c4a156;
+      color: #3d3320;
     }
 
     hr {
-      border: 0.5px solid #dacba4;
-      margin: 1.5rem 0;
+      border: 0.5px solid #ddcc9e;
+      margin: 1.8rem 0 1rem;
     }
 
-    .footer-note {
-      font-size: 0.75rem;
-      color: #7f6e4e;
+    .verse-footer {
+      font-weight: 500;
+      color: #2e2719;
       text-align: center;
-      margin-top: 1rem;
+      font-size: 0.9rem;
     }
 
-    @media (max-width: 750px) {
-      .private-header {
+    .bottom-caption {
+      background: #f4efe2;
+      padding: 1rem;
+      text-align: center;
+      color: #4e432c;
+      font-weight: 500;
+      font-size: 0.8rem;
+      border-top: 1px solid #dac48b;
+    }
+
+    @media (max-width: 700px) {
+      .sacred-header {
         flex-direction: column;
         align-items: flex-start;
+      }
+      .left-side, .right-side {
+        padding: 2rem 1.5rem;
+      }
+      .kenny-name {
+        font-size: 1.8rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 0.5rem;
+      }
+      .premium-wrapper {
+        border-radius: 2rem;
+      }
+      .btn {
+        padding: 0.7rem 1.4rem;
+        font-size: 0.8rem;
       }
     }
   </style>
 </head>
 <body>
-  <div class="site-wrapper">
-    <!-- Header with cross and private badge -->
-    <header class="private-header">
-      <div class="logo-area">
-        <div class="cross-icon" aria-label="foundation cross">✝️</div>
-        <div class="foundation-title">
+  <div class="premium-wrapper">
+    <!-- Header -->
+    <header class="sacred-header">
+      <div class="brand">
+        <div class="cross-emblem" aria-label="foundation cross">✝️</div>
+        <div class="brand-text">
           <h1>Believers of Jesus</h1>
           <p>Foundation · Est. 2016</p>
         </div>
       </div>
-      <div class="lock-badge">
+      <div class="private-tag">
         <span>🔒</span> PRIVATE · INVITATION ONLY
       </div>
     </header>
 
-    <div class="main-content">
-      <!-- Left side: imagery, Bible call, Kenny Chesney -->
-      <div class="left-panel">
-        <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.5rem;">
+    <div class="main-layout">
+      <!-- Left Content -->
+      <div class="left-side">
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
           <span style="font-size: 2rem;">🕊️</span>
-          <h2 style="font-weight: 500; color: #3f3520; letter-spacing: 1px;">Faith in Action</h2>
+          <h2 style="font-weight: 500; color: #3f3520; letter-spacing: 0.5px;">Faith in Action</h2>
         </div>
-        <p style="color: #5f5237; font-weight: 400; margin-bottom: 1.2rem; font-size: 1.1rem;">
+        <p style="color: #5f5237; font-weight: 400; margin-bottom: 1rem; font-size: 1.1rem;">
           Not for status. Not for fame. Because the Word says so.
         </p>
-        
-        <div class="bible-quote">
+
+        <div class="scripture-box">
           “Let us not love with words or speech but with actions and in truth.”
           <span>— 1 John 3:18</span>
         </div>
 
-        <!-- Kenny Chesney top contributor with gifted heart -->
-        <div class="kenny-section">
-          <img class="kenny-img" 
-               src="https://images.unsplash.com/photo-1541534741688-d607a2c3c0c3?w=400&auto=format&fit=crop&crop=face" 
-               alt="Kenny Chesney" 
-               onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop';">
-          <div>
-            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-              <h3>Kenny Chesney</h3>
-              <span class="contributor-badge">TOP CONTRIBUTOR</span>
+        <!-- Kenny Chesney - top contributor, no image, only name and title -->
+        <div class="top-contributor">
+          <div class="kenny-header">
+            <div>
+              <div class="kenny-name">
+                Kenny Chesney
+                <span class="gifted-badge"><span class="heart-icon">❤️‍🔥</span> Gifted Heart</span>
+              </div>
+              <div class="contributor-title">🏆 Top Contributor · Quiet Servant</div>
             </div>
-            <div class="gifted-heart">
-              <span>❤️‍🔥</span> <span style="font-size:1.2rem;">Gifted Heart · Quiet Servant</span>
-            </div>
-            <p style="color: #4a3c25; font-style: italic; max-width: 280px;">
-              “He gives quietly, never seeking recognition. A true heart for the Kingdom.”
-            </p>
+          </div>
+          <div class="quote-text">
+            “He gives quietly, never seeking recognition. A true heart for the Kingdom.”
           </div>
         </div>
 
-        <!-- Caption for foundation values -->
-        <div style="margin-top: 2rem; display: flex; gap: 0.8rem; align-items: center; color: #2e2b20;">
+        <div style="margin-top: 1.8rem; display: flex; gap: 0.6rem; align-items: center; color: #2e2b20;">
           <span style="font-size: 1.8rem;">📖</span>
-          <p style="font-weight: 500;">“Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.” <span style="display: block; font-weight: 700; margin-top: 0.2rem;">2 Corinthians 9:7</span></p>
+          <p style="font-weight: 500; font-size: 0.95rem;">“Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.” <span style="display: block; font-weight: 700; margin-top: 0.2rem;">2 Corinthians 9:7</span></p>
         </div>
       </div>
 
-      <!-- Right side: private members, invitation info -->
-      <div class="right-panel">
+      <!-- Right Side: Partners names & titles only, invitation section -->
+      <div class="right-side">
         <h2 style="color: #3d3520; font-weight: 600; margin-bottom: 0.3rem; display: flex; align-items: center; gap: 0.3rem;">
           <span>🌟</span> Trusted Partners
         </h2>
-        <p style="color: #6b5d3e; font-size: 0.9rem; margin-bottom: 1.2rem;">Only invited members who prove they know the Word.</p>
-        
-        <div class="members-grid">
-          <div class="member-card">
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop" alt="David">
-            <div class="member-info">
-              <strong>David M.</strong>
-              <p>Elder · Texas</p>
-            </div>
+        <p style="color: #6b5d3e; font-size: 0.9rem; margin-bottom: 1.2rem;">Proven members who know the Word and live it.</p>
+
+        <div class="partners-grid">
+          <div class="partner-entry">
+            <div class="partner-name">David M.</div>
+            <div class="partner-title">Elder · Texas</div>
           </div>
-          <div class="member-card">
-            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&auto=format&fit=crop" alt="Rebecca">
-            <div class="member-info">
-              <strong>Rebecca S.</strong>
-              <p>Mission Partner</p>
-            </div>
+          <div class="partner-entry">
+            <div class="partner-name">Rebecca S.</div>
+            <div class="partner-title">Mission Partner</div>
           </div>
-          <div class="member-card">
-            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop" alt="Michael">
-            <div class="member-info">
-              <strong>Michael A.</strong>
-              <p>Servant Leader</p>
-            </div>
+          <div class="partner-entry">
+            <div class="partner-name">Michael A.</div>
+            <div class="partner-title">Servant Leader</div>
           </div>
-          <div class="member-card">
-            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&auto=format&fit=crop" alt="Sarah">
-            <div class="member-info">
-              <strong>Sarah J.</strong>
-              <p>Quiet Giver</p>
-            </div>
+          <div class="partner-entry">
+            <div class="partner-name">Sarah J.</div>
+            <div class="partner-title">Quiet Giver</div>
           </div>
         </div>
 
-        <div class="invite-note">
-          <p style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.6rem;">🔐 ACCESS BY INVITATION ONLY</p>
-          <p style="margin-bottom: 1rem; font-size: 0.9rem;">If you’re seeing this site, you have access through a current member.<br>Reach out to that member to learn how to become a partner and donate.</p>
-          <div class="btn-row" style="justify-content: center;">
-            <button class="btn" type="button" onclick="return false;">🙏 Partner Pathway</button>
+        <div class="invitation-message">
+          <p style="font-weight: 700; font-size: 1.2rem; margin-bottom: 0.6rem;">🔐 ACCESS BY INVITATION ONLY</p>
+          <p style="margin-bottom: 1.2rem; font-size: 0.95rem; color: #3b3220;">
+            If you're viewing this site, you've been granted access through a current member.<br>
+            Reach out to that member directly to learn how to become a partner and donate.
+          </p>
+          <div class="btn-group">
+            <button class="btn btn-outline-light" type="button" onclick="return false;">🙏 Partner Pathway</button>
             <button class="btn btn-gold" type="button" onclick="return false;">🕊️ Donate (via member)</button>
           </div>
-          <p style="font-size: 0.7rem; color: #7e6b45; margin-top: 0.8rem;">
-            Buttons do not navigate—members personally guide you.
+          <p style="font-size: 0.7rem; color: #7f6b44; margin-top: 1rem;">
+            Buttons do not navigate — members personally guide you.
           </p>
         </div>
 
         <hr>
-        <p style="font-weight: 500; color: #2f2817; text-align: center;">✞ “For where your treasure is, there your heart will be also.” <span style="display: block; font-weight:700;">Matthew 6:21</span></p>
-        <div class="footer-note">
-          Believers of Jesus Foundation · Private charity · Est. 2016<br>
-          All contributions stewarded with reverence.
+        <p class="verse-footer">✞ “For where your treasure is, there your heart will be also.” <span style="display: block; font-weight:700; margin-top: 0.2rem;">Matthew 6:21</span></p>
+        <div style="font-size: 0.7rem; color: #7f6e4e; text-align: center; margin-top: 0.8rem;">
+          Believers of Jesus Foundation · Private charity<br>All contributions stewarded with reverence.
         </div>
       </div>
     </div>
-    <!-- subtle bottom caption -->
-    <div style="background: #f3efe3; padding: 1rem; text-align: center; color: #4a402b; font-size: 0.8rem; border-top: 1px solid #ddcd9e;">
+
+    <div class="bottom-caption">
       ✦ “Not for status or fame — just to help, because the Bible says so.” ✦
     </div>
   </div>
